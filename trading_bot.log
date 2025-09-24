@@ -1,0 +1,4 @@
+2025-09-24 10:20:49,750 - INFO - Bot initialized in TESTNET mode
+2025-09-24 10:21:05,883 - ERROR - Balance fetch failed: APIError(code=-2014): API-key format invalid.
+2025-09-24 10:21:13,598 - ERROR - Balance fetch failed: APIError(code=-2014): API-key format invalid.
+2025-09-24 10:22:28,889 - ERROR - Market order failed: APIError(code=-2014): API-key format invalid.
